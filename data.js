@@ -133,7 +133,7 @@ export const portfolioData = {
   ],
 
   contact: {
-    email: "Smartyboss123@gmail.com",
+    email: "Narendra.xedrix@gmail.com",
     socials: [
       { label: "GitHub", handle: "@ixmguddu", url: "https://github.com/ixmguddu" },
       { label: "Instagram", handle: "@nxedrix", url: "https://instagram.com/nxedrix" },
