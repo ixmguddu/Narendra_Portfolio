@@ -1,7 +1,7 @@
 export const portfolioData = {
   brand: "Narendra Xedrix",
   name: "Narendra",
-  role: "Python Developer · Cyber Security Enthusiast · Creative Builder",
+  role: "Python Developer · Cyber Security Enthusiast · Creative Builder · Database Administrator",
   bio: "Python automation aur Cyber Security / Ethical Hacking ke fundamentals par kaam kar raha hoon. Code ke saath-saath modern 3D web experiences, UI design aur video editing mera creative side hai.",
   since: "Since 2026",
   location: "India",
