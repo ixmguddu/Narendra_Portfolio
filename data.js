@@ -3,7 +3,7 @@ export const portfolioData = {
   name: "Narendra",
   role: "Python Developer · Cyber Security Enthusiast · Creative Builder · Database Administrator",
   bio: "Python automation aur Cyber Security / Ethical Hacking ke fundamentals par kaam kar raha hoon. Code ke saath-saath modern 3D web experiences, UI design aur video editing mera creative side hai.",
-  since: "Since 2026",
+  since: "Since 2003",
   location: "India",
   status: "OPEN TO COLLAB & LEARNING",
 
@@ -132,12 +132,13 @@ export const portfolioData = {
     },
   ],
 
-  contact: {
+   contact: {
     email: "Narendra.xedrix@gmail.com",
     socials: [
-      { label: "GitHub", handle: "@ixmguddu", url: "https://github.com/ixmguddu" },
-      { label: "Instagram", handle: "@nxedrix", url: "https://instagram.com/nxedrix" },
       { label: "YouTube", handle: "@nxedrix", url: "https://youtube.com/@nxedrix" },
+      { label: "Instagram", handle: "@nxedrix", url: "https://instagram.com/nxedrix" },
+      { label: "GitHub", handle: "@ixmguddu", url: "https://github.com/ixmguddu" },
+      { label: "LinkedIn", handle: "in/mr-narendra", url: "https://www.linkedin.com/in/mr-narendra" },
+      { label: "Fiverr", handle: "@narendraa108", url: "https://www.fiverr.com/narendraa108?public_mode=true" },
     ],
   },
-};
