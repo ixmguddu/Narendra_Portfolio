@@ -135,7 +135,7 @@ export const portfolioData = {
    contact: {
     email: "Narendra.xedrix@gmail.com",
     socials: [
-      { label: "YouTube", handle: "@nxedrix", url: "https://youtube.com/@nxedrix" },
+      { label: "YouTube", handle: "@nxedrix", url: "https://youtube.com/@nxedrix?sub_confirmation=1" },
       { label: "Instagram", handle: "@nxedrix", url: "https://instagram.com/nxedrix" },
       { label: "GitHub", handle: "@ixmguddu", url: "https://github.com/ixmguddu" },
       { label: "LinkedIn", handle: "in/mr-narendra", url: "https://www.linkedin.com/in/mr-narendra" },
